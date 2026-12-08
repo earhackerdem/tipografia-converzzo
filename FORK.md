@@ -5,10 +5,7 @@ Fork de [productoraudiovisual-droid/tipografia-converzzo](https://github.com/pro
 ## Qué cambia
 - Marketplace renombrado a `tipografia-converzzo-ehd` para no chocar con el original si ambos están agregados.
 - Versión `1.0.0-ehd.1`: la del original más el sufijo `-ehd.N`.
-- Se quitaron los comandos que no encajan con contenido de tecnología (comercio, negocio local, emojis, ofertas):
-  - `/sub-emoji`
-  - `/cuenta-regresiva`
-- El `motor/` y `VERSION` quedan intactos: el motor sigue soportando esos efectos y el comando combinado puede usarlos si se piden.
+- Todos los comandos del original se conservan; el `motor/` y `VERSION` quedan intactos.
 
 ## Traer cambios del original
 ```
